@@ -13,13 +13,13 @@ description: 仅在用户显式指定调用时激活的六阶段工作流；支�
 - 本技能负责：阶段推进、阶段门禁、汇报格式、回退策略。
 - 本技能不替代工具类技能；检索、通知与 Go 约束仍由对应技能承载。
 
-## 默认关联技能（相对当前文件路径）
+## 默认关联技能（相对全局配置根文件夹路径）
 
-- 代码检索：`../../skills-internal/mcp-search-context`。
-- 通知触发：`../../skills-internal/mcp-notify`。
-- Golang 指南：`../../skills-internal/golang-guidelines`。
-- Golang 模式：`../../skills-internal/golang-patterns`。
-- API 设计：`../../skills-internal/api-design`。
+- 代码检索：`./skills-internal/mcp-search-context`。
+- 通知触发：`./skills-internal/mcp-notify`。
+- Golang 指南：`./skills-internal/golang-guidelines`。
+- Golang 模式：`./skills-internal/golang-patterns`。
+- API 设计：`./skills-internal/api-design`。
 
 ## MCP 工具协同规则
 
