@@ -1,0 +1,6 @@
+interface:
+  display_name: "Golang开发指南"
+  short_description: "确认 Go 包用法、生成文件边界和 gopls 工具的适用范围"
+  default_prompt: "使用 $golang-guidelines 核对 Go 模块、包用法和文件修改边界，按需选择 gopls 工具。"
+policy:
+  allow_implicit_invocation: true

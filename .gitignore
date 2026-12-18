@@ -1,3 +1,8 @@
 .vscode/
 .ace-tool/
-skills/.system/
+/skills/.system/
+/skills/agent-ext
+/skills/cloudwego
+/skills/confgorm
+/skills/confhertz
+/skills/confx

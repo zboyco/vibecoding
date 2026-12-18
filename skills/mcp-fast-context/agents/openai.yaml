@@ -1,0 +1,6 @@
+interface:
+  display_name: "快速代码检索"
+  short_description: "从业务行为定位未知实现与跨模块调用链，并核对相关代码。"
+  default_prompt: "使用 $mcp-fast-context 定位这段业务流程的实现和调用链，并核对关键文件。"
+policy:
+  allow_implicit_invocation: true
